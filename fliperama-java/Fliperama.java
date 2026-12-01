@@ -109,12 +109,18 @@ static void cadastrar(ArrayList<Jogador> jogadores) {
 
     titulo("NOVO JOGADOR");
     novo.apelido = lerTexto("Apelido");
-    novo.partidas = 0;
-    jogadores.add(novo);
-    System.out.println("Jogador " + novo.apelido + " cadastrado.");
+for (Jogador j : jogadores) {
+    if (j.apelido.equals(novo.apelido)) {
+        System.out.println("Esse apelido ja esta cadastrado.");
+        return;
+    }
 }
 
-static void listar(ArrayList<Jogador> jogadores) {
+novo.partidas = 0;
+jogadores.add(novo);
+System.out.println("Jogador " + novo.apelido + " cadastrado.");
+
+}static void listar(ArrayList<Jogador> jogadores) {
     Jogador j;
     int i, qtd = jogadores.size();
 
