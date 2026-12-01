@@ -218,7 +218,7 @@ static void jogarAdivinhe(ArrayList<Jogador> jogadores) {
         }
 
         jogador = jogadores.get(pos);
-        jogador.partidas = jogador.partidas + 1; // empate tambem e partida jogada
+        jogador.partidas = jogador.partidas + 1; 
     }
 
     static void mostrarMenu() {
@@ -240,7 +240,7 @@ static void jogarAdivinhe(ArrayList<Jogador> jogadores) {
         carregar(jogadores);
         mostrarMenu();
         opcao = lerNumero("Sua escolha", 0, 4);
-        opcao = lerNumero("Sua escolha", 0, 3);
+        opcao = lerNumero("Sua escolha", 0, 4);
         while (opcao != 0) {
             if (opcao == 1) {
                 jogarAdivinhe(jogadores);
